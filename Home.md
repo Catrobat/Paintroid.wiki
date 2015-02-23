@@ -3,4 +3,4 @@ Paintroid is the Codename for Pocket Paint which can be downloaded in the [Googl
 
 Pocket Paint is a painting application explicitly adapted to work best in combination with [Catroid(Pocket Code)](https://github.com/Catrobat/Catroid).
 
-All important information can be found in this wiki here. If you have any additional questions please contact us at support@catrobat.org
+All important information can be found in this wiki [here](https://github.com/Catrobat/Catroid/wiki). If you have any additional questions please contact us at support@catrobat.org
